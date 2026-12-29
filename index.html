@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Encode and decode Base64 and URLs with full Unicode (Vietnamese) support, in your browser."><title>Base64 & URL Tools</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="wrap"><header class="hero"><span class="badge">🧰 Developer tool · Runs locally</span><h1>Base64 &amp; <span>URL Tools</span></h1><p>Encode and decode Base64 and URLs — Vietnamese text included.<br><em>Mã hóa và giải mã Base64, URL — hỗ trợ đầy đủ tiếng Việt có dấu.</em></p>
+<div class="stats"><div class="stat"><b id="statIn">0</b><span>input characters</span></div><div class="stat"><b id="statOut">0</b><span>output characters</span></div><div class="stat"><b id="statBytes">0</b><span>input UTF-8 bytes</span></div></div></header>
+<main><section class="card"><label for="inputText">Input</label><textarea id="inputText"></textarea>
+<div class="row" style="margin-top:12px">
+<button id="b64EncBtn" type="button">Base64 encode</button>
+<button id="b64DecBtn" type="button">Base64 decode</button>
+<button id="urlEncBtn" type="button">URL encode</button>
+<button id="urlDecBtn" type="button">URL decode</button></div>
+<div class="row" style="margin-top:10px">
+<button class="ghost" id="sampleBtn" type="button">Vietnamese sample</button>
+<button class="ghost" id="swapBtn" type="button">Output → input</button>
+<button class="ghost" id="copyBtn" type="button">Copy output</button>
+<button class="ghost" id="clearBtn" type="button">Clear</button></div>
+<p id="errorOut" style="color:#f87171"></p></section>
+<section class="card"><label for="outputText">Output</label><textarea id="outputText" readonly></textarea></section></main><footer>Runs entirely in your browser — nothing is uploaded or sent anywhere.</footer></div>
+<script src="app.js"></script></body></html>
